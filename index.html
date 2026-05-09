@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Downloader</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="logo">
+                <i class="fab fa-tiktok"></i>
+            </div>
+            <h1>TikTok Downloader</h1>
+            <p class="subtitle">Download video TikTok tanpa watermark, gratis!</p>
+
+            <form id="downloadForm">
+                <div class="input-group">
+                    <i class="fas fa-link input-icon"></i>
+                    <input 
+                        type="url" 
+                        id="urlInput" 
+                        placeholder="Tempel link video TikTok di sini..." 
+                        required
+                        autocomplete="off"
+                    >
+                </div>
+                <button type="submit" id="submitBtn">
+                    <i class="fas fa-download"></i>
+                    <span>Download Video</span>
+                </button>
+            </form>
+
+            <div id="result" class="result hidden">
+                <div class="preview-container">
+                    <video id="videoPreview" controls></video>
+                    <img id="thumbnailPreview" alt="Thumbnail">
+                    <div class="play-overlay" id="playOverlay">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                </div>
+
+                <div class="video-info" id="videoInfo">
+                    <div class="info-row">
+                        <i class="fas fa-user"></i>
+                        <span id="authorName"></span>
+                    </div>
+                    <div class="info-row">
+                        <i class="fas fa-heart"></i>
+                        <span id="likeCount"></span>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button id="downloadBtn" class="btn-primary">
+                        <i class="fas fa-download"></i> Download Video
+                    </button>
+                    <button id="downloadAudioBtn" class="btn-secondary">
+                        <i class="fas fa-music"></i> Download Audio
+                    </button>
+                </div>
+            </div>
+
+            <div id="error" class="error hidden">
+                <i class="fas fa-exclamation-circle"></i>
+                <span id="errorMessage"></span>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Memproses video...</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Tool ini hanya untuk keperluan pribadi. Hormati hak cipta kreator.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
